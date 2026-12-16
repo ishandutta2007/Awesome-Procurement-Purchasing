@@ -48,9 +48,9 @@ The **global procurement software market** is estimated at **$7.5–8.2 billion 
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.*
 
-| Project | Stars | License | Description |
+| Project | GitHub_Stars | License | Description |
 |---------|-------|---------|-------------|
 | **[ERPNext](https://github.com/frappe/erpnext)** | <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="Stars"/></a> | GPL-3.0 | Full open-source ERP with material requests, RFQs with supplier portal, scorecards. Multi-level workflows, budget controls. Frappe Cloud from $5/mo. **Best for**: SMBs wanting purchasing inside complete ERP with managed hosting path. |
 | **[Odoo Purchase](https://github.com/odoo/odoo)** | <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Stars"/></a> | LGPL-3.0 | Modular ERP with purchase orders, approvals, receiving, supplier invoices. Two-step approval with optional third above threshold. Community free; hosted ~$20/user/mo. **Best for**: Orgs wanting modular purchasing alongside CRM, inventory, accounting. |
